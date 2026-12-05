@@ -1,6 +1,8 @@
 
 import { RichText } from "./Notion/RichText";
 import Box from "@mui/material/Box";
+import Button from "@mui/material/Button";
+import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 import Paper from "@mui/material/Paper";
 import Stack from "@mui/material/Stack";
 import Table from "@mui/material/Table";
@@ -46,6 +48,19 @@ function ListGroup({ listType, items }: { listType: string; items: NotionNode[] 
           <Typography variant="body1" component="span">
             <RichText richText={item.richText} fallback={item.text} />
           </Typography>
+          {item.ottoUrl && (
+            <Button
+              href={item.ottoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              size="small"
+              variant="outlined"
+              endIcon={<OpenInNewIcon fontSize="inherit" />}
+              sx={{ ml: 1, py: 0, verticalAlign: "baseline" }}
+            >
+              Otto
+            </Button>
+          )}
           {item.children && item.children.length > 0 && (
             <Box sx={{ mt: 0.5 }}>
               <NotionBlocks blocks={item.children} />

@@ -4,6 +4,7 @@ import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { NotionBlocks } from "@/components/NotionBlock";
 import rawData from "@/data/cars.json";
+import { addOttoLinks } from "@/lib/otto";
 import type { NotionPageData } from "@/types/notion";
 
 const data = rawData as NotionPageData;
@@ -35,7 +36,9 @@ export default function Home() {
                 {section.title}
               </Typography>
             )}
-            <NotionBlocks blocks={section.blocks} />
+            <NotionBlocks
+              blocks={/garder/i.test(section.title) ? addOttoLinks(section.blocks) : section.blocks}
+            />
           </Box>
         ))}
       </Stack>

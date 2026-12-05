@@ -24,6 +24,7 @@ export interface NotionNode {
   hasColumnHeader?: boolean;
   hasRowHeader?: boolean;
   cells?: string[];
+  ottoUrl?: string;
   children?: NotionNode[];
 }
 
