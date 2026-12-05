@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2026-12-04T16:39:49.626Z",
+  "fetchedAt": "2026-12-05T09:30:22.906Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -10548,10 +10548,10 @@
             {
               "id": "414fd166-f7d5-801f-aded-fdf32fbf2b05",
               "type": "numbered_list_item",
-              "text": "Peugeot 306 MAXI rallye 1/12 pas encore reçue pas encore payée",
+              "text": "Peugeot 306 MAXI rallye 1/12 décembre payée",
               "richText": [
                 {
-                  "text": "Peugeot 306 MAXI rallye 1/12 pas encore reçue pas encore payée",
+                  "text": "Peugeot 306 MAXI rallye 1/12 décembre payée",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -10576,10 +10576,10 @@
             {
               "id": "416fd166-f7d5-80d2-aff7-e1ed1bcbe904",
               "type": "numbered_list_item",
-              "text": "Peugeot 505 v6 pas encore reçue pas encore payée",
+              "text": "Peugeot 505 V6 decembre payée",
               "richText": [
                 {
-                  "text": "Peugeot 505 v6 pas encore reçue pas encore payée",
+                  "text": "Peugeot 505 V6 decembre payée",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -10590,10 +10590,10 @@
             {
               "id": "416fd166-f7d5-8018-9782-f5de106a5401",
               "type": "numbered_list_item",
-              "text": "Peugeot 504 dangel pas encore reçue pas encore payée",
+              "text": "Peugeot 504 dangel decembre payée",
               "richText": [
                 {
-                  "text": "Peugeot 504 dangel pas encore reçue pas encore payée",
+                  "text": "Peugeot 504 dangel decembre payée",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -10604,10 +10604,10 @@
             {
               "id": "416fd166-f7d5-80ac-986a-d526e72d3ca9",
               "type": "numbered_list_item",
-              "text": "Renault 18 Turbo police pas encore reçue pas encore payée",
+              "text": "Renault 18 Turbo police décembre payée",
               "richText": [
                 {
-                  "text": "Renault 18 Turbo police pas encore reçue pas encore payée",
+                  "text": "Renault 18 Turbo police décembre payée",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -10674,10 +10674,24 @@
             {
               "id": "41ffd166-f7d5-80b5-9da0-d0b9bded592b",
               "type": "numbered_list_item",
-              "text": "Subaru wrc sti 3 portes pas encore reçue pas encore payée",
+              "text": "Subaru wrc sti 3 portes decembre payée",
               "richText": [
                 {
-                  "text": "Subaru wrc sti 3 portes pas encore reçue pas encore payée",
+                  "text": "Subaru wrc sti 3 portes decembre payée",
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                }
+              ]
+            },
+            {
+              "id": "42dfd166-f7d5-80cf-891c-feacd640a899",
+              "type": "numbered_list_item",
+              "text": "Porsche 911 4s décembre payée ",
+              "richText": [
+                {
+                  "text": "Porsche 911 4s décembre payée ",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -10688,10 +10702,10 @@
             {
               "id": "41ffd166-f7d5-80ea-a60c-c2f199df3cf5",
               "type": "numbered_list_item",
-              "text": "Bmw M5 e60 pas encore reçue pas encore payée",
+              "text": "Bmw M5 e60 Décembre payée",
               "richText": [
                 {
-                  "text": "Bmw M5 e60 pas encore reçue pas encore payée",
+                  "text": "Bmw M5 e60 Décembre payée",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -17764,13 +17778,13 @@
                   ],
                   "children": [
                     {
-                      "id": "269fd166-f7d5-80de-9aef-cce535947efa",
+                      "id": "42dfd166-f7d5-8032-93d1-c2091a6f294f",
                       "type": "numbered_list_item",
-                      "text": "Porsche 911 [996.2] Carrera 4S Dark blue 2002 (coupé)",
+                      "text": "Porsche 996 turbo ",
                       "richText": [
                         {
-                          "text": "Porsche 911 [996.2] Carrera 4S Dark blue 2002 (coupé)",
-                          "bold": true,
+                          "text": "Porsche 996 turbo ",
+                          "bold": false,
                           "italic": false,
                           "strikethrough": false,
                           "code": false
@@ -17833,10 +17847,10 @@
         {
           "id": "2bcfd166-f7d5-806a-afb8-f3d14ebd438f",
           "type": "paragraph",
-          "text": "26571.37 / 421.7",
+          "text": "26840.37 / 426.0",
           "richText": [
             {
-              "text": "26571.37 / 421.7",
+              "text": "26840.37 / 426.0",
               "bold": false,
               "italic": false,
               "strikethrough": false,
@@ -18379,10 +18393,10 @@
         {
           "id": "d6f43c59-e919-49b7-8b93-79b9d285e748",
           "type": "paragraph",
-          "text": "471 au total /  421 financées ",
+          "text": "467 au total /  426 financées ",
           "richText": [
             {
-              "text": "471 au total /  421 financées ",
+              "text": "467 au total /  426 financées ",
               "bold": false,
               "italic": false,
               "strikethrough": false,
