@@ -94,6 +94,7 @@ export function NotionBlock({ block }: { block: NotionNode }) {
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography variant="body1" sx={{ fontWeight: 600 }}>
                 <RichText richText={block.richText} fallback={block.text} />
+                {block.children?.length ? ` (${block.children.length})` : ""}
               </Typography>
             </AccordionSummary>
             <AccordionDetails>
@@ -199,7 +200,7 @@ export function NotionBlock({ block }: { block: NotionNode }) {
         return (
           <Grid container spacing={3}>
             {block.children?.map((column) => (
-              <Grid key={column.id} size="grow" sx={{ minWidth: 0 }}>
+              <Grid key={column.id} size={{ xs: 6, md: "grow" }} sx={{ minWidth: 0 }}>
                 {column.children && <NotionBlocks blocks={column.children} />}
               </Grid>
             ))}
