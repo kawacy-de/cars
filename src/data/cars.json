@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2026-12-05T09:30:22.906Z",
+  "fetchedAt": "2026-12-08T19:35:35.128Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -10782,6 +10782,34 @@
                   "code": false
                 }
               ]
+            },
+            {
+              "id": "42ffd166-f7d5-80f7-9e11-ffc7020d6ef4",
+              "type": "numbered_list_item",
+              "text": "Renault Clio 3 RS alien pas encore reçue pas encore payée",
+              "richText": [
+                {
+                  "text": "Renault Clio 3 RS alien pas encore reçue pas encore payée",
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                }
+              ]
+            },
+            {
+              "id": "430fd166-f7d5-801f-b85e-dc0e12c597e7",
+              "type": "numbered_list_item",
+              "text": "Renault Clio 3 RS alien pas encore reçue pas encore payée",
+              "richText": [
+                {
+                  "text": "Renault Clio 3 RS alien pas encore reçue pas encore payée",
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                }
+              ]
             }
           ]
         },
@@ -11047,34 +11075,6 @@
               "richText": [
                 {
                   "text": "Renault Megane RS perf",
-                  "bold": false,
-                  "italic": false,
-                  "strikethrough": false,
-                  "code": false
-                }
-              ]
-            },
-            {
-              "id": "20ffd166-f7d5-80db-9072-f114dc0fa1c2",
-              "type": "numbered_list_item",
-              "text": "Renault Clio 3 Ph.2 RS alien",
-              "richText": [
-                {
-                  "text": "Renault Clio 3 Ph.2 RS alien",
-                  "bold": false,
-                  "italic": false,
-                  "strikethrough": false,
-                  "code": false
-                }
-              ]
-            },
-            {
-              "id": "20ffd166-f7d5-8038-aca9-d25d6b3b2b6f",
-              "type": "numbered_list_item",
-              "text": "Renault Clio 3 Ph.2 RS alien",
-              "richText": [
-                {
-                  "text": "Renault Clio 3 Ph.2 RS alien",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,

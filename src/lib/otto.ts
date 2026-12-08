@@ -41,6 +41,7 @@ export function findOttoUrl(carName: string): string | undefined {
   return best?.url;
 }
 
+// add Otto URL to numbered list items
 export function addOttoLinks(blocks: NotionNode[]): NotionNode[] {
   return blocks.map((block) => ({
     ...block,
