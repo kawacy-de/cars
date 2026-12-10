@@ -5,12 +5,6 @@ import {
   Grid,
   Link,
   Paper,
-  Table,
-  TableBody,
-  TableCell,
-  TableContainer,
-  TableHead,
-  TableRow,
   Typography,
 } from "@mui/material";
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
@@ -20,39 +14,8 @@ import { Checkbox } from "@mui/material";
 import { Accordion } from "@mui/material";
 import { AccordionSummary } from "@mui/material";
 import { AccordionDetails } from "@mui/material";
-import { NotionBlocks } from "../NotionBlock";
-
-function TableBlock({ block }: { block: NotionNode }) {
-  const rows = block.children ?? [];
-  const [headerRow, ...bodyRows] = block.hasColumnHeader ? rows : [undefined, ...rows];
-
-  return (
-    <TableContainer component={Paper} variant="outlined">
-      <Table size="small">
-        {headerRow && (
-          <TableHead>
-            <TableRow>
-              {headerRow.cells?.map((cell, i) => (
-                <TableCell key={i} sx={{ fontWeight: 700 }}>
-                  {cell}
-                </TableCell>
-              ))}
-            </TableRow>
-          </TableHead>
-        )}
-        <TableBody>
-          {bodyRows.map((row) =>
-            row ? (
-              <TableRow key={row.id}>
-                {row.cells?.map((cell, i) => <TableCell key={i}>{cell}</TableCell>)}
-              </TableRow>
-            ) : null
-          )}
-        </TableBody>
-      </Table>
-    </TableContainer>
-  );
-}
+import { NotionBlocks } from "./NotionBlocks";
+import { TableBlock } from "./TableGroup";
 
 export function NotionBlock({ block }: { block: NotionNode }) {
     switch (block.type) {

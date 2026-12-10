@@ -2,7 +2,7 @@ import Box from "@mui/material/Box";
 import Container from "@mui/material/Container";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
-import { NotionBlocks } from "@/components/NotionBlock";
+import { NotionBlocks } from "@/components/Notion/NotionBlocks";
 import rawData from "@/data/cars.json";
 import { addOttoLinks } from "@/lib/otto";
 import type { NotionPageData } from "@/types/notion";

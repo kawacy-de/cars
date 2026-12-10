@@ -5,6 +5,8 @@ const fs = require('fs');
 const path = require('path');
 
 const brands = [
+  "alfa-romeo",
+  "alpine",
   "audi",
   "bmw",
   "citroën",
