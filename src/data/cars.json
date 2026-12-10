@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2026-12-10T20:08:12.066Z",
+  "fetchedAt": "2026-12-10T20:47:51.980Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -16185,10 +16185,10 @@
                 {
                   "id": "a1468479-146a-40de-95c5-8fe66297e968",
                   "type": "toggle",
-                  "text": "Peugeot (39)",
+                  "text": "Peugeot (38)",
                   "richText": [
                     {
-                      "text": "Peugeot (39)",
+                      "text": "Peugeot (38)",
                       "bold": false,
                       "italic": false,
                       "strikethrough": false,
@@ -16568,20 +16568,6 @@
                         {
                           "text": "Peugeot 405 Mi16 Le Mans Rouge Lucifer 1993 (berline)",
                           "bold": true,
-                          "italic": false,
-                          "strikethrough": false,
-                          "code": false
-                        }
-                      ]
-                    },
-                    {
-                      "id": "12efd166-f7d5-80be-a0fa-ec77a3b68e98",
-                      "type": "numbered_list_item",
-                      "text": "Peugeot 406 BTCC (berline)",
-                      "richText": [
-                        {
-                          "text": "Peugeot 406 BTCC (berline)",
-                          "bold": false,
                           "italic": false,
                           "strikethrough": false,
                           "code": false
