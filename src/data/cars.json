@@ -1,11 +1,11 @@
 {
   "title": "Cars",
-  "fetchedAt": "2026-12-08T19:35:35.128Z",
+  "fetchedAt": "2026-12-10T20:08:12.066Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
       "level": 2,
-      "title": "Vendues (638)",
+      "title": "Vendues (763)",
       "blocks": [
         {
           "id": "ae05de86-7550-44eb-ba2f-0183fbe8578b",
@@ -7296,10 +7296,8 @@
               ]
             },
             {
-              "id": "134fd166-f7d5-8001-bf7e-effda1bfa2f0",
-              "type": "paragraph",
-              "text": "",
-              "richText": []
+              "id": "12dfd166-f7d5-80c9-bfcd-e0a9a5a63e3a",
+              "type": "synced_block"
             }
           ]
         },
@@ -9066,12 +9064,6 @@
                   "code": false
                 }
               ]
-            },
-            {
-              "id": "181fd166-f7d5-80ff-8136-d3ec2fab1021",
-              "type": "paragraph",
-              "text": "",
-              "richText": []
             }
           ]
         },
@@ -10810,14 +10802,22 @@
                   "code": false
                 }
               ]
+            },
+            {
+              "id": "432fd166-f7d5-8043-a226-df282a011d4f",
+              "type": "numbered_list_item",
+              "text": "Renault 25 V6 bleu pas encore reçue pas encore payée",
+              "richText": [
+                {
+                  "text": "Renault 25 V6 bleu pas encore reçue pas encore payée",
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                }
+              ]
             }
           ]
-        },
-        {
-          "id": "173fd166-f7d5-8053-9d62-ced8a095b642",
-          "type": "paragraph",
-          "text": "",
-          "richText": []
         },
         {
           "id": "2c8413f1-560c-4bb3-9cce-b1a959f30ce4",
@@ -15702,20 +15702,6 @@
               "richText": [
                 {
                   "text": "Renault la brute ok",
-                  "bold": false,
-                  "italic": false,
-                  "strikethrough": false,
-                  "code": false
-                }
-              ]
-            },
-            {
-              "id": "416fd166-f7d5-803b-a7c9-fab3f1b3db0d",
-              "type": "numbered_list_item",
-              "text": "Renault 25 V6 injection bleu ok",
-              "richText": [
-                {
-                  "text": "Renault 25 V6 injection bleu ok",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
