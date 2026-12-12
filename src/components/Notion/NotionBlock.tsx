@@ -115,7 +115,7 @@ export function NotionBlock({ block }: { block: NotionNode }) {
         return <Divider />;
   
       case "image": {
-        // eslint-disable-next-line @next/next/no-img-element
+         
         return block.url ? (
           <Box component="figure" sx={{ m: 0 }}>
             <Box

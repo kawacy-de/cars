@@ -1,3 +1,34 @@
+# Projet cars
+
+Site Next.js (App Router) qui affiche des fiches voitures issues de Notion et une galerie de produits issus d'Otto.
+
+## Stack
+- Next.js 16, React 19, TypeScript
+- UI : MUI (`@mui/material`, thème dans `src/theme.ts`) + Tailwind 4
+- Pas de base de données : les données sont des JSON statiques dans `src/data/`
+
+## Structure
+- `src/app/` : pages (`page.tsx` = accueil, `galerie/`)
+- `src/components/` : composants ; `Notion/` = rendu des blocs Notion
+- `src/lib/` : logique métier (matching Otto, noms de voitures, galerie)
+- `src/types/` : types partagés
+- `scripts/` : récupération des données
+
+## Commandes
+- `npm run dev` : serveur de dev (http://localhost:3000)
+- `npm run lint` : ESLint, à lancer avant chaque commit
+- `npm run build` : build de production
+- `npm run fetch:notion` : régénère `src/data/cars.json` (nécessite `NOTION_TOKEN` et `NOTION_PAGE_ID` dans `.env`)
+- `npm run fetch:otto` : régénère `src/data/otto-products.json`
+
+## Règles
+- Ne jamais modifier à la main `src/data/*.json` : passer par les scripts.
+- Ne jamais lire, afficher ou commiter `.env`.
+- Typer avec TypeScript, éviter `any` ; mettre les types partagés dans `src/types/`.
+- Réutiliser les composants existants avant d'en créer de nouveaux.
+- Utiliser les composants MUI (`Box`, `Typography`, `Button`, `Stack`…) plutôt que du HTML brut (`div`, `p`, `button`…).
+- Avant de terminer une tâche : `npm run lint` et `npm run build` doivent passer.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know
