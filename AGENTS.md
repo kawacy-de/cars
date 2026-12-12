@@ -20,6 +20,7 @@ Site Next.js (App Router) qui affiche des fiches voitures issues de Notion et un
 - `npm run build` : build de production
 - `npm run fetch:notion` : régénère `src/data/cars.json` (nécessite `NOTION_TOKEN` et `NOTION_PAGE_ID` dans `.env`)
 - `npm run fetch:otto` : régénère `src/data/otto-products.json`
+- `/game` et `/pm` sont protégées par un code : variable `ACCESS_CODE` dans `.env` (voir `src/proxy.ts`)
 
 ## Règles
 - Ne jamais modifier à la main `src/data/*.json` : passer par les scripts.

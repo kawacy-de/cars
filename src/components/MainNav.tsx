@@ -12,6 +12,8 @@ export default function MainNav() {
       <Tabs value={usePathname()} aria-label="Navigation principale">
         <Tab component={Link} href="/" value="/" label="Liste" />
         <Tab component={Link} href="/galerie" value="/galerie" label="Galerie" />
+        <Tab component={Link} href="/game" value="/game" label="Game" />
+        <Tab component={Link} href="/pm" value="/pm" label="PM" />
       </Tabs>
     </Container>
   );
