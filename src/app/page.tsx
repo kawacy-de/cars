@@ -5,9 +5,11 @@ import Typography from "@mui/material/Typography";
 import { NotionBlocks } from "@/components/Notion/NotionBlocks";
 import rawData from "@/data/cars.json";
 import { addOttoLinks } from "@/lib/otto";
+import { withRealSoldTotals } from "@/lib/soldTotals";
 import type { NotionPageData } from "@/types/notion";
 
-const data = rawData as NotionPageData;
+const raw = rawData as NotionPageData;
+const data = { ...raw, sections: raw.sections.map(withRealSoldTotals) };
 
 export default function Home() {
   return (
