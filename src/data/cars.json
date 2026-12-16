@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2026-12-16T20:24:16.509Z",
+  "fetchedAt": "2026-12-16T20:41:42.403Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -16229,13 +16229,20 @@
                       ]
                     },
                     {
-                      "id": "128fd166-f7d5-8051-8382-c6c449d58cc3",
+                      "id": "438fd166-f7d5-805f-ba70-fa298372d359",
                       "type": "numbered_list_item",
-                      "text": "Audi RS 6 (C6) Avant Phantom Black Pearl Effect 2008 (break)",
+                      "text": "Audi RS 6 Clubsport MTM Black 2004 (break)",
                       "richText": [
                         {
-                          "text": "Audi RS 6 (C6) Avant Phantom Black Pearl Effect 2008 (break)",
+                          "text": "Audi RS 6 Clubsport MTM Black 2004 ",
                           "bold": true,
+                          "italic": false,
+                          "strikethrough": false,
+                          "code": false
+                        },
+                        {
+                          "text": "(break)",
+                          "bold": false,
                           "italic": false,
                           "strikethrough": false,
                           "code": false
@@ -16243,13 +16250,13 @@
                       ]
                     },
                     {
-                      "id": "128fd166-f7d5-80b0-a317-deab4003b1f3",
+                      "id": "128fd166-f7d5-8051-8382-c6c449d58cc3",
                       "type": "numbered_list_item",
-                      "text": "Audi RS6 C5 MTN (break)",
+                      "text": "Audi RS 6 (C6) Avant Phantom Black Pearl Effect 2008 (break)",
                       "richText": [
                         {
-                          "text": "Audi RS6 C5 MTN (break)",
-                          "bold": false,
+                          "text": "Audi RS 6 (C6) Avant Phantom Black Pearl Effect 2008 (break)",
+                          "bold": true,
                           "italic": false,
                           "strikethrough": false,
                           "code": false
@@ -17681,10 +17688,17 @@
                     {
                       "id": "128fd166-f7d5-8026-a36c-f275aa34f172",
                       "type": "numbered_list_item",
-                      "text": "Bmw M3 e30 alpina (coupé)",
+                      "text": "BMW (E30) M3 Europameister Macau Bleu Metallic 1988 (coupé)",
                       "richText": [
                         {
-                          "text": "Bmw M3 e30 alpina (coupé)",
+                          "text": "BMW (E30) M3 Europameister Macau Bleu Metallic 1988",
+                          "bold": true,
+                          "italic": false,
+                          "strikethrough": false,
+                          "code": false
+                        },
+                        {
+                          "text": " (coupé)",
                           "bold": false,
                           "italic": false,
                           "strikethrough": false,
@@ -17765,10 +17779,17 @@
                     {
                       "id": "165fd166-f7d5-8036-9e06-c064a4062b9b",
                       "type": "numbered_list_item",
-                      "text": "Bmw M3 E46 concept touring (break)",
+                      "text": "BMW E46 Touring M3 Concept Chrome Shadow Metallic 2000 (break)",
                       "richText": [
                         {
-                          "text": "Bmw M3 E46 concept touring (break)",
+                          "text": "BMW E46 Touring M3 Concept Chrome Shadow Metallic 2000",
+                          "bold": true,
+                          "italic": false,
+                          "strikethrough": false,
+                          "code": false
+                        },
+                        {
+                          "text": " (break)",
                           "bold": false,
                           "italic": false,
                           "strikethrough": false,
@@ -18231,10 +18252,10 @@
             {
               "id": "378fd166-f7d5-80f3-86f4-ec8921ce1569",
               "type": "numbered_list_item",
-              "text": "Peugeot 406",
+              "text": "Peugeot 406 3.0 V6 24V (Phase II) Bleu de Chine 2000 (berline)",
               "richText": [
                 {
-                  "text": "Peugeot 406",
+                  "text": "Peugeot 406 3.0 V6 24V (Phase II) Bleu de Chine 2000 (berline)",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -18245,10 +18266,17 @@
             {
               "id": "37afd166-f7d5-8007-9149-ea8b5d71b6b4",
               "type": "numbered_list_item",
-              "text": "Peugeot 406 coupé ",
+              "text": "Peugeot 406 Ph.1 Coupe V6 Jaune Louxor 1997 (coupé) ",
               "richText": [
                 {
-                  "text": "Peugeot 406 coupé ",
+                  "text": "Peugeot 406 Ph.1 Coupe V6 Jaune Louxor 1997 (coupé)",
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                },
+                {
+                  "text": " ",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -18301,11 +18329,11 @@
             {
               "id": "378fd166-f7d5-8005-ae94-fccfa392a81b",
               "type": "numbered_list_item",
-              "text": "Peugeot 309",
+              "text": "Peugeot 309 Ph.1 GTI Blanc Meije 1987 (compacte)",
               "richText": [
                 {
-                  "text": "Peugeot 309",
-                  "bold": false,
+                  "text": "Peugeot 309 Ph.1 GTI Blanc Meije 1987 (compacte)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18315,10 +18343,10 @@
             {
               "id": "372fd166-f7d5-8073-8f0a-ddd74c65be5e",
               "type": "numbered_list_item",
-              "text": "Bmw M3 E60",
+              "text": "Bmw M5 E60",
               "richText": [
                 {
-                  "text": "Bmw M3 E60",
+                  "text": "Bmw M5 E60",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -18343,11 +18371,11 @@
             {
               "id": "378fd166-f7d5-8042-940e-ce4e4dc31da7",
               "type": "numbered_list_item",
-              "text": "Bmw M3 E46 ",
+              "text": "Bmw E46 M3 Laguna Seca Blue 2000 (coupé)",
               "richText": [
                 {
-                  "text": "Bmw M3 E46 ",
-                  "bold": false,
+                  "text": "Bmw E46 M3 Laguna Seca Blue 2000 (coupé)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18357,11 +18385,11 @@
             {
               "id": "372fd166-f7d5-80a2-a583-c25532d6bb94",
               "type": "numbered_list_item",
-              "text": "Bmw E39 M5 ",
+              "text": "Bmw M5 e39 black saphir (berline)",
               "richText": [
                 {
-                  "text": "Bmw E39 M5 ",
-                  "bold": true,
+                  "text": "Bmw M5 e39 black saphir (berline)",
+                  "bold": false,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18371,10 +18399,17 @@
             {
               "id": "378fd166-f7d5-804c-b2e2-fa2629315d98",
               "type": "numbered_list_item",
-              "text": "Bmw M3 E90 ",
+              "text": "BMW M3 (E90) CRT Frozen Polar Silver 2011 (berline)",
               "richText": [
                 {
-                  "text": "Bmw M3 E90 ",
+                  "text": "BMW M3 (E90) CRT Frozen Polar Silver 2011 ",
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                },
+                {
+                  "text": "(berline)",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -18385,10 +18420,10 @@
             {
               "id": "37cfd166-f7d5-804c-82b3-c6b540eafc42",
               "type": "numbered_list_item",
-              "text": "Peugeot 206",
+              "text": "Peugeot 206 S16 (citadine)",
               "richText": [
                 {
-                  "text": "Peugeot 206",
+                  "text": "Peugeot 206 S16 (citadine)",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -18399,10 +18434,17 @@
             {
               "id": "37afd166-f7d5-80d5-81d8-cc495c8e7333",
               "type": "numbered_list_item",
-              "text": "Renault Laguna ",
+              "text": "Renault Laguna V6 3.0 Baccara Gris Opale 1996 (berline) ",
               "richText": [
                 {
-                  "text": "Renault Laguna ",
+                  "text": "Renault Laguna V6 3.0 Baccara Gris Opale 1996 (berline)",
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                },
+                {
+                  "text": " ",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -18413,11 +18455,11 @@
             {
               "id": "378fd166-f7d5-8004-9da3-f4c46f8c3f30",
               "type": "numbered_list_item",
-              "text": "Peugeot 205",
+              "text": "Peugeot 205 1.9 GTI Le Mans Miami Blue 1991 (citadine)",
               "richText": [
                 {
-                  "text": "Peugeot 205",
-                  "bold": false,
+                  "text": "Peugeot 205 1.9 GTI Le Mans Miami Blue 1991 (citadine)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18427,11 +18469,11 @@
             {
               "id": "37cfd166-f7d5-8001-b6b5-d443a9db1368",
               "type": "numbered_list_item",
-              "text": "Peugeot 607",
+              "text": "Peugeot 607 3.0 V6 Phase 2 Blue Montebello 2008 (berline, routière)",
               "richText": [
                 {
-                  "text": "Peugeot 607",
-                  "bold": false,
+                  "text": "Peugeot 607 3.0 V6 Phase 2 Blue Montebello 2008 (berline, routière)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18441,11 +18483,11 @@
             {
               "id": "378fd166-f7d5-80fd-a06d-c5f01abcfd7a",
               "type": "numbered_list_item",
-              "text": "Peugeot 405",
+              "text": "Peugeot 405 Mi16 Le Mans Rouge Lucifer 1993 (berline)",
               "richText": [
                 {
-                  "text": "Peugeot 405",
-                  "bold": false,
+                  "text": "Peugeot 405 Mi16 Le Mans Rouge Lucifer 1993 (berline)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18469,11 +18511,11 @@
             {
               "id": "378fd166-f7d5-8098-af7e-c2756c9fa182",
               "type": "numbered_list_item",
-              "text": "Bmw M3 e36",
+              "text": "Bmw E36 M3 Estoril Blue 1995 (berline)",
               "richText": [
                 {
-                  "text": "Bmw M3 e36",
-                  "bold": false,
+                  "text": "Bmw E36 M3 Estoril Blue 1995 (berline)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18553,11 +18595,11 @@
             {
               "id": "37cfd166-f7d5-8030-9d71-d97aab0b5130",
               "type": "numbered_list_item",
-              "text": "Peugeot 308 3",
+              "text": "Peugeot 308 GT Red 2022 (compacte)",
               "richText": [
                 {
-                  "text": "Peugeot 308 3",
-                  "bold": false,
+                  "text": "Peugeot 308 GT Red 2022 (compacte)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18567,11 +18609,11 @@
             {
               "id": "378fd166-f7d5-8002-9186-d9206d5f6d9b",
               "type": "numbered_list_item",
-              "text": "Peugeot 208 2",
+              "text": "Peugeot 208 GT Hybrid Red Elixir 2024 (citadine)",
               "richText": [
                 {
-                  "text": "Peugeot 208 2",
-                  "bold": false,
+                  "text": "Peugeot 208 GT Hybrid Red Elixir 2024 (citadine)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18581,11 +18623,11 @@
             {
               "id": "37cfd166-f7d5-8030-babd-f803b7923a94",
               "type": "numbered_list_item",
-              "text": "Peugeot 308 2",
+              "text": "Peugeot 308 GTI Bleu Magnetic /Black 2018 (compacte)",
               "richText": [
                 {
-                  "text": "Peugeot 308 2",
-                  "bold": false,
+                  "text": "Peugeot 308 GTI Bleu Magnetic /Black 2018 (compacte)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18595,10 +18637,10 @@
             {
               "id": "378fd166-f7d5-802a-bbe4-f751253d58a4",
               "type": "numbered_list_item",
-              "text": "Peugeot 306",
+              "text": "Peugeot 306 Le Mans (compacte)",
               "richText": [
                 {
-                  "text": "Peugeot 306",
+                  "text": "Peugeot 306 Le Mans (compacte)",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
@@ -18623,11 +18665,11 @@
             {
               "id": "378fd166-f7d5-80d5-a6d4-c7cf845a4266",
               "type": "numbered_list_item",
-              "text": "Bmw M3 E30 ",
+              "text": "BMW (E30) M3 Europameister Macau Bleu Metallic 1988",
               "richText": [
                 {
-                  "text": "Bmw M3 E30 ",
-                  "bold": false,
+                  "text": "BMW (E30) M3 Europameister Macau Bleu Metallic 1988",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18651,25 +18693,11 @@
             {
               "id": "37cfd166-f7d5-8047-b20f-ef6fd83dd171",
               "type": "numbered_list_item",
-              "text": "Audi RS6 c7",
+              "text": "Audi RS 6 (C6) Avant Phantom Black Pearl Effect 2008 ",
               "richText": [
                 {
-                  "text": "Audi RS6 c7",
-                  "bold": false,
-                  "italic": false,
-                  "strikethrough": false,
-                  "code": false
-                }
-              ]
-            },
-            {
-              "id": "37cfd166-f7d5-80db-9e8f-f3061dd0303f",
-              "type": "numbered_list_item",
-              "text": "Audi RS6 c5",
-              "richText": [
-                {
-                  "text": "Audi RS6 c5",
-                  "bold": false,
+                  "text": "Audi RS 6 (C6) Avant Phantom Black Pearl Effect 2008 ",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18693,11 +18721,11 @@
             {
               "id": "382fd166-f7d5-808f-8530-f2ea49714717",
               "type": "numbered_list_item",
-              "text": "Renault kangoo",
+              "text": "Renault Kangoo 1,4 RT Jaune Citron 396 1998 ",
               "richText": [
                 {
-                  "text": "Renault kangoo",
-                  "bold": false,
+                  "text": "Renault Kangoo 1,4 RT Jaune Citron 396 1998 ",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false

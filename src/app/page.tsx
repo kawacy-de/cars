@@ -39,7 +39,13 @@ export default function Home() {
               </Typography>
             )}
             <NotionBlocks
-              blocks={/garder/i.test(section.title) ? addOttoLinks(section.blocks) : section.blocks}
+              blocks={
+                /classement/i.test(section.title)
+                  ? addOttoLinks(section.blocks, true)
+                  : /garder/i.test(section.title)
+                    ? addOttoLinks(section.blocks)
+                    : section.blocks
+              }
             />
           </Box>
         ))}

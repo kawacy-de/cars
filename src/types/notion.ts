@@ -25,6 +25,9 @@ export interface NotionNode {
   hasRowHeader?: boolean;
   cells?: string[];
   ottoUrl?: string;
+  /** Set on list items that must show a thumbnail (fallback icon when ottoImage is missing). */
+  showImage?: boolean;
+  ottoImage?: string;
   children?: NotionNode[];
 }
 
