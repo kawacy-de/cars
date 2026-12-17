@@ -1,3 +1,5 @@
+import type { ModelMatch } from "@/types/model";
+
 export const STATUSES = ["À garder", "En cours", "Vendues"] as const;
 export type CarStatus = (typeof STATUSES)[number];
 
@@ -10,5 +12,6 @@ export interface GalleryCar {
   soldYear?: string;
   /** Number of identical entries in Notion. */
   count: number;
-  otto?: { url: string; image?: string; price: string; exact: boolean };
+  /** Otto model, else GT Spirit model. */
+  otto?: ModelMatch;
 }

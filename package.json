@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "fetch:notion": "node scripts/fetch-notion.js",
-    "fetch:otto": "node scripts/fetch-otto.js"
+    "fetch:otto": "node scripts/fetch-otto.js",
+    "fetch:gts": "node scripts/fetch-gts.js"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

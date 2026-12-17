@@ -59,7 +59,13 @@ export interface OttoMatch<P> {
   exact: boolean;
 }
 
-export function createOttoMatcher<P extends Product>(productsByBrand: Record<string, P[]>) {
+/** Otto's "G" references are the 1/12 range. */
+const isOttoLargeScale = (reference: string) => /^G\d/.test(reference);
+
+export function createOttoMatcher<P extends Product>(
+  productsByBrand: Record<string, P[]>,
+  isLargeScaleRef: (reference: string) => boolean = isOttoLargeScale
+) {
   const catalogue = new Map(
     Object.entries(productsByBrand).map(([brand, products]) => {
       const entries = products
@@ -103,8 +109,8 @@ export function createOttoMatcher<P extends Product>(productsByBrand: Record<str
 
       const productCoverage = weigh(matchedTokens(tokens, car)) / weigh(tokens);
       const exact = matched.size === car.length && productCoverage === 1;
-      // Otto's "G" references are the 1/12 range. Notion does not always note the scale, so a full name is enough.
-      if (!exact && /^G\d/.test(product.reference) !== isLargeScale) continue;
+      // Notion does not always note the scale, so a full name is enough.
+      if (!exact && isLargeScaleRef(product.reference) !== isLargeScale) continue;
 
       const score = coverage + productCoverage;
       if (score > (best?.score ?? 0)) best = { product, score, exact };

@@ -76,10 +76,10 @@ function CarCard({ car }: { car: GalleryCar }) {
             rel="noopener noreferrer"
             size="small"
             endIcon={<OpenInNewIcon fontSize="inherit" />}
-            aria-label={`Voir ${car.name} chez Otto`}
+            aria-label={`Voir ${car.name} chez ${otto.source}`}
             sx={{ mt: "auto", alignSelf: "flex-start" }}
           >
-            Otto · {otto.price}
+            {otto.price ? `${otto.source} · ${otto.price}` : otto.source}
           </Button>
         )}
       </CardContent>

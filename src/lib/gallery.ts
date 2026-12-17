@@ -37,7 +37,6 @@ export function getGalleryCars(): GalleryCar[] {
         continue;
       }
 
-      const match = matchOtto(name, brand);
       cars.set(key, {
         id: node.id,
         name,
@@ -46,12 +45,7 @@ export function getGalleryCars(): GalleryCar[] {
         status,
         soldYear: year,
         count: 1,
-        otto: match && {
-          url: match.product.url,
-          image: match.product.cover?.bySize.home_default.url,
-          price: match.product.price,
-          exact: match.exact,
-        },
+        otto: matchOtto(name, brand),
       });
     }
   }

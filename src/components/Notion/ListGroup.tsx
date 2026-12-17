@@ -38,7 +38,7 @@ export function ListGroup({ listType, items }: { listType: string; items: Notion
                 endIcon={<OpenInNewIcon fontSize="inherit" />}
                 sx={{ ml: 1, py: 0, verticalAlign: "baseline" }}
               >
-                Otto
+                {item.ottoSource ?? "Otto"}
               </Button>
             )}
             {item.children && item.children.length > 0 && (
