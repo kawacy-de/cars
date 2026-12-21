@@ -12,6 +12,6 @@ export interface GalleryCar {
   soldYear?: string;
   /** Number of identical entries in Notion. */
   count: number;
-  /** Otto model, else GT Spirit model. */
+  /** Otto model, else GT Spirit model, else Ty-Bolid model. */
   otto?: ModelMatch;
 }

@@ -1,6 +1,6 @@
-export type ModelSource = "Otto" | "GT Spirit";
+export type ModelSource = "Otto" | "GT Spirit" | "Ty-Bolid";
 
-/** Scale model matched to a car, from Otto or, failing that, GT Spirit. */
+/** Scale model matched to a car, from Otto, else GT Spirit, else Ty-Bolid. */
 export interface ModelMatch {
   source: ModelSource;
   url: string;

@@ -1,5 +1,6 @@
 import rawGts from "@/data/gts-products.json";
 import rawOtto from "@/data/otto-products.json";
+import rawTyBolid from "@/data/tybolid-products.json";
 import { parseCarName } from "@/lib/carName";
 import { createOttoMatcher } from "@/lib/ottoMatcher";
 import type { GtsProduct, GtsProductsByBrand } from "@/types/gts";
@@ -14,8 +15,10 @@ const { mercedes = [], ...gtsByBrand } = rawGts as GtsProductsByBrand;
 gtsByBrand["mercedes-benz"] = [...(gtsByBrand["mercedes-benz"] ?? []), ...mercedes];
 // GT Spirit references ("GT800") all start with G: none is Otto's 1/12 range.
 const matchGtsProduct = createOttoMatcher<GtsProduct>(gtsByBrand, () => false);
+// Ty-Bolid only sells GT Spirit (1/18) models, so none is 1/12.
+const matchTyBolidProduct = createOttoMatcher(rawTyBolid as OttoProductsByBrand, () => false);
 
-/** Otto model of the car, else GT Spirit model when Otto has none. */
+/** Otto model of the car, else GT Spirit model, else Ty-Bolid model. */
 export function matchOtto(name: string, brand: string): ModelMatch | undefined {
   const otto = matchOttoProduct(name, brand);
   if (otto) {
@@ -39,6 +42,19 @@ export function matchOtto(name: string, brand: string): ModelMatch | undefined {
       image: product.images[0]?.url,
       thumbnail: product.images[0]?.thumbnail,
       price: product.price ? product.price.toLocaleString("fr-FR", { style: "currency", currency: "EUR" }) : undefined,
+      exact,
+    };
+  }
+
+  const tyBolid = matchTyBolidProduct(name, brand);
+  if (tyBolid) {
+    const { product, exact } = tyBolid;
+    return {
+      source: "Ty-Bolid",
+      url: product.url,
+      image: product.cover?.bySize.home_default.url,
+      thumbnail: product.cover?.bySize.medium_default.url,
+      price: product.price,
       exact,
     };
   }
