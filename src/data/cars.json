@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2026-12-21T17:57:54.531Z",
+  "fetchedAt": "2026-12-22T08:27:20.770Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -17730,10 +17730,10 @@
                 {
                   "id": "122fd166-f7d5-80b2-a686-e1a36b3245c2",
                   "type": "toggle",
-                  "text": "Bmw (32)",
+                  "text": "Bmw (31)",
                   "richText": [
                     {
-                      "text": "Bmw (32)",
+                      "text": "Bmw (31)",
                       "bold": false,
                       "italic": false,
                       "strikethrough": false,
@@ -18140,20 +18140,6 @@
                       "richText": [
                         {
                           "text": "BMW M5 CS",
-                          "bold": false,
-                          "italic": false,
-                          "strikethrough": false,
-                          "code": false
-                        }
-                      ]
-                    },
-                    {
-                      "id": "439fd166-f7d5-80ec-938a-e3fd46aade6a",
-                      "type": "numbered_list_item",
-                      "text": "BMW M5 (F90) Competition",
-                      "richText": [
-                        {
-                          "text": "BMW M5 (F90) Competition",
                           "bold": false,
                           "italic": false,
                           "strikethrough": false,
