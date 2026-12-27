@@ -28,8 +28,8 @@ export interface NotionNode {
   cells?: string[];
   ottoUrl?: string;
   ottoSource?: ModelSource;
-  /** Set on list items that must show a thumbnail (fallback icon when ottoImage is missing). */
-  showImage?: boolean;
+  /** Set on the cars of the ranking: shown with a thumbnail and star ratings. */
+  rateable?: boolean;
   ottoImage?: string;
   children?: NotionNode[];
 }
