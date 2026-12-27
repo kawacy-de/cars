@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2026-12-22T08:27:20.770Z",
+  "fetchedAt": "2026-12-27T19:11:00.646Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -14968,20 +14968,6 @@
               ]
             },
             {
-              "id": "317fd166-f7d5-80e1-baf6-d6ce64cebcd7",
-              "type": "numbered_list_item",
-              "text": "Mercedes-Benz AMG 70TE Brilliant Silver 1996 ok",
-              "richText": [
-                {
-                  "text": "Mercedes-Benz AMG 70TE Brilliant Silver 1996 ok",
-                  "bold": true,
-                  "italic": false,
-                  "strikethrough": false,
-                  "code": false
-                }
-              ]
-            },
-            {
               "id": "372fd166-f7d5-8074-925e-e3361c4d5b98",
               "type": "numbered_list_item",
               "text": "Alfa Romeo 155 GTA Stradale Alfa Red 130 1993 ok",
@@ -16178,6 +16164,20 @@
               "richText": [
                 {
                   "text": "Alpine A110 R Ultime Matte Solar Orange 2025",
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                }
+              ]
+            },
+            {
+              "id": "443fd166-f7d5-80a0-8e16-e0f49a1de925",
+              "type": "numbered_list_item",
+              "text": "Mercedes 70 te AMG pas encore reçue pas encore payee",
+              "richText": [
+                {
+                  "text": "Mercedes 70 te AMG pas encore reçue pas encore payee",
                   "bold": false,
                   "italic": false,
                   "strikethrough": false,
