@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2026-12-28T16:19:34.875Z",
+  "fetchedAt": "2026-12-28T16:31:20.214Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -18446,20 +18446,6 @@
                 {
                   "text": "Bmw M5 E60",
                   "bold": false,
-                  "italic": false,
-                  "strikethrough": false,
-                  "code": false
-                }
-              ]
-            },
-            {
-              "id": "372fd166-f7d5-80a4-8b09-c8c0eef3f5d4",
-              "type": "numbered_list_item",
-              "text": "Bmw M5 G90 Peable Beach Frozen Orange Metallic 2025 ",
-              "richText": [
-                {
-                  "text": "Bmw M5 G90 Peable Beach Frozen Orange Metallic 2025 ",
-                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
