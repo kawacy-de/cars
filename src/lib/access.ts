@@ -15,9 +15,9 @@ export async function accessToken(): Promise<string | null> {
   return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-/** A same-site path to go back to after unlocking, or /game. */
+/** A same-site path to go back to after unlocking, or /game. The home page counts: saving ratings needs the code. */
 export function safeNext(next: unknown): string {
-  return typeof next === "string" && PROTECTED_PATHS.some((p) => next === p || next.startsWith(`${p}/`))
+  return typeof next === "string" && (next === "/" || PROTECTED_PATHS.some((p) => next === p || next.startsWith(`${p}/`)))
     ? next
     : PROTECTED_PATHS[0];
 }

@@ -17,7 +17,7 @@ export default async function CodePage({ searchParams }: { searchParams: Promise
           Accès protégé
         </Typography>
         <Typography variant="body2" color="text.secondary" gutterBottom>
-          Tape le code pour accéder à cette page.
+          Tape le code pour continuer.
         </Typography>
         <CodeForm next={safeNext(next)} />
       </Paper>

@@ -12,3 +12,8 @@ export type CarRating = Partial<Record<Criterion, number>>;
 
 /** Ratings by Notion block id. */
 export type CarRatings = Record<string, CarRating>;
+
+/** Ratings to write by Notion block id; null removes the rating. */
+export type RatingChanges = Record<string, CarRating | null>;
+
+export type SaveResult = "saved" | "locked" | "error";

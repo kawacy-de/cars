@@ -11,7 +11,8 @@ import DirectionsCarIcon from "@mui/icons-material/DirectionsCar";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 import { NotionBlocks } from "@/components/Notion/NotionBlocks";
 import { RichText } from "@/components/Notion/RichText";
-import { globalRating, saveRating, useRatings } from "@/lib/ratings";
+import { SaveRatingsBar } from "@/components/SaveRatingsBar";
+import { globalRating, rateCar, useRatings } from "@/lib/ratings";
 import type { NotionNode } from "@/types/notion";
 import { CRITERIA, type CarRating } from "@/types/rating";
 
@@ -54,7 +55,7 @@ function RankedCar({ car, rank, rating = {} }: { car: NotionNode; rank: number; 
               value={rating[key] ?? null}
               getLabelText={(value) => `${value} sur 10`}
               // clicking the selected star again gives null: that is how a 0 is set
-              onChange={(_, value) => saveRating(car.id, { ...rating, [key]: value ?? 0 })}
+              onChange={(_, value) => rateCar(car.id, { ...rating, [key]: value ?? 0 })}
             />
             <Typography variant="body2" color="text.secondary">
               {formatNote(rating[key])}/10
@@ -82,7 +83,7 @@ function RankedCar({ car, rank, rating = {} }: { car: NotionNode; rank: number; 
             </Button>
           )}
           {Object.keys(rating).length > 0 && (
-            <Button size="small" color="inherit" sx={{ py: 0 }} onClick={() => saveRating(car.id, {})}>
+            <Button size="small" color="inherit" sx={{ py: 0 }} onClick={() => rateCar(car.id, {})}>
               Effacer
             </Button>
           )}
@@ -96,7 +97,7 @@ function RankedCar({ car, rank, rating = {} }: { car: NotionNode; rank: number; 
 
 /** Cars sorted by global rating; those not fully rated follow, in the Notion order. */
 export function RankedCarList({ cars }: { cars: NotionNode[] }) {
-  const ratings = useRatings();
+  const { ratings, changes } = useRatings();
   const score = (car: NotionNode) => globalRating(ratings[car.id]) ?? -1;
   const ranked = [...cars].sort((a, b) => score(b) - score(a));
 
@@ -105,6 +106,7 @@ export function RankedCarList({ cars }: { cars: NotionNode[] }) {
       <Typography variant="body2" color="text.secondary">
         Une voiture est classée dès que toutes ses notes sont données. Recliquez sur l&apos;étoile choisie pour mettre 0.
       </Typography>
+      <SaveRatingsBar changes={changes} />
       <Box component="ol" sx={{ m: 0, p: 0, listStyle: "none" }}>
         {ranked.map((car, index) => (
           <RankedCar key={car.id} car={car} rank={index + 1} rating={ratings[car.id]} />

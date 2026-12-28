@@ -5,7 +5,8 @@ Site Next.js (App Router) qui affiche des fiches voitures issues de Notion et un
 ## Stack
 - Next.js 16, React 19, TypeScript
 - UI : MUI (`@mui/material`, thème dans `src/theme.ts`) + Tailwind 4
-- Pas de base de données : les données sont des JSON statiques dans `src/data/`
+- Données des voitures : JSON statiques dans `src/data/`
+- Notes du classement : MongoDB Atlas (`src/lib/mongodb.ts`, `src/lib/ratingsDb.ts`), brouillon dans le `localStorage`
 
 ## Structure
 - `src/app/` : pages (`page.tsx` = accueil, `galerie/`)
@@ -21,7 +22,8 @@ Site Next.js (App Router) qui affiche des fiches voitures issues de Notion et un
 - `npm run fetch:notion` : régénère `src/data/cars.json` (nécessite `NOTION_TOKEN` et `NOTION_PAGE_ID` dans `.env`)
 - `npm run fetch:otto` : régénère `src/data/otto-products.json`
 - `npm run fetch:gts` : régénère `src/data/gts-products.json` (modèles GT Spirit)
-- `/game` et `/pm` sont protégées par un code : variable `ACCESS_CODE` dans `.env` (voir `src/proxy.ts`)
+- `/game` et `/pm` sont protégées par un code : variable `ACCESS_CODE` dans `.env` (voir `src/proxy.ts`) ; l'enregistrement des notes aussi
+- Notes : `MONGODB_URI` dans `.env.local` (`npx vercel env pull .env.local`)
 
 ## Règles
 - Ne jamais modifier à la main `src/data/*.json` : passer par les scripts.
