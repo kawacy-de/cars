@@ -28,8 +28,7 @@ export interface NotionNode {
   cells?: string[];
   ottoUrl?: string;
   ottoSource?: ModelSource;
-  /** Set on the cars of the ranking: shown with a thumbnail and star ratings. */
-  rateable?: boolean;
+  /** Thumbnail of the model, set on the cars of the ranking. */
   ottoImage?: string;
   children?: NotionNode[];
 }

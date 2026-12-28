@@ -60,8 +60,8 @@ export function matchOtto(name: string, brand: string): ModelMatch | undefined {
   }
 }
 
-// add model URL to numbered list items; for the ranking, also the thumbnail and star ratings
-export function addOttoLinks(blocks: NotionNode[], ranking = false): NotionNode[] {
+// add model URL to numbered list items; also its thumbnail when withImages
+export function addOttoLinks(blocks: NotionNode[], withImages = false): NotionNode[] {
   return blocks.map((block) => {
     const isCar = block.type === "numbered_list_item" && !!block.text;
     const car = isCar ? parseCarName(block.text!) : undefined;
@@ -70,9 +70,8 @@ export function addOttoLinks(blocks: NotionNode[], ranking = false): NotionNode[
       ...block,
       ottoUrl: model?.url,
       ottoSource: model?.source,
-      rateable: isCar && ranking,
-      ottoImage: ranking ? model?.thumbnail : undefined,
-      children: block.children && addOttoLinks(block.children, ranking),
+      ottoImage: withImages ? model?.thumbnail : undefined,
+      children: block.children && addOttoLinks(block.children, withImages),
     };
   });
 }

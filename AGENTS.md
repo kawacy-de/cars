@@ -9,7 +9,7 @@ Site Next.js (App Router) qui affiche des fiches voitures issues de Notion et un
 - Notes du classement : MongoDB Atlas (`src/lib/mongodb.ts`, `src/lib/ratingsDb.ts`), brouillon dans le `localStorage`
 
 ## Structure
-- `src/app/` : pages (`page.tsx` = accueil, `galerie/`)
+- `src/app/` : pages (`page.tsx` = accueil, `galerie/`, `classement/`)
 - `src/components/` : composants ; `Notion/` = rendu des blocs Notion
 - `src/lib/` : logique métier (matching Otto, noms de voitures, galerie)
 - `src/types/` : types partagés

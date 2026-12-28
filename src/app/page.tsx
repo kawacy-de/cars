@@ -5,11 +5,12 @@ import Typography from "@mui/material/Typography";
 import { NotionBlocks } from "@/components/Notion/NotionBlocks";
 import rawData from "@/data/cars.json";
 import { addOttoLinks } from "@/lib/otto";
+import { isRankingSection } from "@/lib/ranking";
 import { withRealSoldTotals } from "@/lib/soldTotals";
 import type { NotionPageData } from "@/types/notion";
 
 const raw = rawData as NotionPageData;
-const data = { ...raw, sections: raw.sections.map(withRealSoldTotals) };
+const data = { ...raw, sections: raw.sections.filter((section) => !isRankingSection(section)).map(withRealSoldTotals) };
 
 export default function Home() {
   return (
@@ -38,15 +39,7 @@ export default function Home() {
                 {section.title}
               </Typography>
             )}
-            <NotionBlocks
-              blocks={
-                /classement/i.test(section.title)
-                  ? addOttoLinks(section.blocks, true)
-                  : /garder/i.test(section.title)
-                    ? addOttoLinks(section.blocks)
-                    : section.blocks
-              }
-            />
+            <NotionBlocks blocks={/garder/i.test(section.title) ? addOttoLinks(section.blocks) : section.blocks} />
           </Box>
         ))}
       </Stack>

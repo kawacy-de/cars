@@ -54,7 +54,7 @@ export function SaveRatingsBar({ changes }: { changes: RatingChanges }) {
         <Alert
           severity="warning"
           action={
-            <Button component={Link} href="/code?next=/" color="inherit" size="small">
+            <Button component={Link} href="/code?next=/classement" color="inherit" size="small">
               Taper le code
             </Button>
           }

@@ -2557,6 +2557,91 @@
       "regular_price_amount": 109.9,
       "regular_price": "109,90 €",
       "discount_to_display": null
+    },
+    {
+      "add_to_cart_url": "/",
+      "url": "/",
+      "canonical_url": "/",
+      "labels": {
+        "tax_short": "TTC",
+        "tax_long": "TTC"
+      },
+      "main_variants": [],
+      "id_product": "n2",
+      "price": "109,90 €",
+      "reference": "GT967",
+      "active": "1",
+      "description_short": "",
+      "link_rewrite": "bmw-x5-m-competition",
+      "name": "BMW X5 M Competition",
+      "category_name": "GTS",
+      "link": "/",
+      "rate": 20,
+      "tax_name": "TVA 20%",
+      "unit_price": "",
+      "cover": {
+        "bySize": {
+          "small_default": {
+            "url": "/img/ty-bolid/n2.jpg",
+            "width": 800,
+            "height": 800
+          },
+          "cart_default": {
+            "url": "/img/ty-bolid/n2.jpg",
+            "width": 800,
+            "height": 800
+          },
+          "medium_default": {
+            "url": "/img/ty-bolid/n2.jpg",
+            "width": 800,
+            "height": 800
+          },
+          "home_default": {
+            "url": "/img/ty-bolid/n2.jpg",
+            "width": 800,
+            "height": 800
+          },
+          "large_default": {
+            "url": "/img/ty-bolid/n2.jpg",
+            "width": 800,
+            "height": 800
+          },
+          "zoom_default": {
+            "url": "/img/ty-bolid/n2.jpg",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "small": {
+          "url": "/img/ty-bolid/n2.jpg",
+          "width": 800,
+          "height": 800
+        },
+        "medium": {
+          "url": "/img/ty-bolid/n2.jpg",
+          "width": 800,
+          "height": 800
+        },
+        "large": {
+          "url": "/img/ty-bolid/n2.jpg",
+          "width": 800,
+          "height": 800
+        },
+        "legend": "",
+        "id_image": "49658",
+        "cover": "1",
+        "position": "1",
+        "associatedVariants": []
+      },
+      "has_discount": false,
+      "discount_type": null,
+      "discount_percentage": null,
+      "discount_percentage_absolute": null,
+      "discount_amount": null,
+      "price_amount": 109.9,
+      "regular_price_amount": 109.9,
+      "regular_price": "109,90 €",
+      "discount_to_display": null
     }
   ],
   "brabus": [
