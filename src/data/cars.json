@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2026-12-28T16:31:20.214Z",
+  "fetchedAt": "2026-12-30T17:14:10.560Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -12693,20 +12693,6 @@
               ]
             },
             {
-              "id": "20ffd166-f7d5-80a7-9a67-e1e83c91f9b1",
-              "type": "numbered_list_item",
-              "text": "Audi s3",
-              "richText": [
-                {
-                  "text": "Audi s3",
-                  "bold": false,
-                  "italic": false,
-                  "strikethrough": false,
-                  "code": false
-                }
-              ]
-            },
-            {
               "id": "20ffd166-f7d5-80c5-a323-f00e9f05361b",
               "type": "numbered_list_item",
               "text": "Audi RS3 performance ok ",
@@ -16794,10 +16780,10 @@
                     {
                       "id": "12efd166-f7d5-80e8-bd25-de5898fd98c6",
                       "type": "numbered_list_item",
-                      "text": "Peugeot 308 II GTI rouge (compacte)",
+                      "text": "Peugeot 308 GTI Rouge Ultimate / Noir Perla 2018 (compacte)",
                       "richText": [
                         {
-                          "text": "Peugeot 308 II GTI rouge (compacte)",
+                          "text": "Peugeot 308 GTI Rouge Ultimate / Noir Perla 2018 (compacte)",
                           "bold": false,
                           "italic": false,
                           "strikethrough": false,
@@ -18714,10 +18700,10 @@
             {
               "id": "37cfd166-f7d5-8030-babd-f803b7923a94",
               "type": "numbered_list_item",
-              "text": "Peugeot 308 GTI Bleu Magnetic /Black 2018 (compacte)",
+              "text": " Peugeot 308 GTI Rouge Ultimate / Noir Perla 2018 (compacte)",
               "richText": [
                 {
-                  "text": "Peugeot 308 GTI Bleu Magnetic /Black 2018 (compacte)",
+                  "text": " Peugeot 308 GTI Rouge Ultimate / Noir Perla 2018 (compacte)",
                   "bold": true,
                   "italic": false,
                   "strikethrough": false,
@@ -18810,6 +18796,34 @@
               ]
             },
             {
+              "id": "444fd166-f7d5-80bf-9972-c57163c13c68",
+              "type": "numbered_list_item",
+              "text": "Volkswagen Golf VIII R Lapiz Blue Metallic 2021 (compacte)",
+              "richText": [
+                {
+                  "text": "Volkswagen Golf VIII R Lapiz Blue Metallic 2021 (compacte)",
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                }
+              ]
+            },
+            {
+              "id": "444fd166-f7d5-80a1-a275-c329755fbf68",
+              "type": "numbered_list_item",
+              "text": "Renault Megane 4 RS performance Kit Orange Tonic 2020 (compacte)",
+              "richText": [
+                {
+                  "text": "Renault Megane 4 RS performance Kit Orange Tonic 2020 (compacte)",
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                }
+              ]
+            },
+            {
               "id": "37cfd166-f7d5-80db-869d-c3e080d76b40",
               "type": "numbered_list_item",
               "text": "Peugeot 208 1",
@@ -18817,6 +18831,20 @@
                 {
                   "text": "Peugeot 208 1",
                   "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                }
+              ]
+            },
+            {
+              "id": "444fd166-f7d5-8050-8339-fcecd761681a",
+              "type": "numbered_list_item",
+              "text": "Renault Mégane RS RB7 Black Etoile GNE 2012 (compacte)",
+              "richText": [
+                {
+                  "text": "Renault Mégane RS RB7 Black Etoile GNE 2012 (compacte)",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false

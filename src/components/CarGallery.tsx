@@ -127,6 +127,27 @@ export default function CarGallery({ cars }: { cars: GalleryCar[] }) {
         value={status}
         onChange={(_, value: CarStatus | typeof ALL | null) => value && filter(setStatus)(value)}
         aria-label="Statut"
+        sx={{
+          alignSelf: "flex-start",
+          p: 0.5,
+          gap: 0.5,
+          bgcolor: "action.hover",
+          borderRadius: "999px",
+          "& .MuiToggleButton-root": {
+            border: 0,
+            m: 0,
+            px: { xs: 1.25, sm: 2 },
+            whiteSpace: "nowrap",
+            borderRadius: "999px",
+            textTransform: "none",
+            color: "text.secondary",
+            transition: "background-color .2s, color .2s",
+            "&.Mui-selected, &.Mui-selected:hover": {
+              bgcolor: "primary.main",
+              color: "primary.contrastText",
+            },
+          },
+        }}
       >
         {STATUSES.map((value) => (
           <ToggleButton key={value} value={value}>
@@ -139,12 +160,32 @@ export default function CarGallery({ cars }: { cars: GalleryCar[] }) {
       <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
         <TextField
           label="Rechercher"
+          sx={{
+            flexGrow: 1,
+            "& .MuiOutlinedInput-root": { borderRadius: "62.4375rem" },
+            "&::before": {
+              content: '""',
+              position: "absolute",
+              inset: "-.125rem",
+              borderRadius: "62.4375rem",
+              padding: "1px",
+              pointerEvents: "none",
+              zIndex: 2,
+              background:
+                "conic-gradient(from var(--hs-a), transparent 0deg 250deg, rgba(255, 255, 255, .1) 290deg, rgba(255, 255, 255, .8) 328deg, rgba(255, 255, 255, .1) 350deg, transparent 360deg)",
+              WebkitMask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)",
+              WebkitMaskComposite: "xor",
+              mask: "linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0)",
+              opacity: 0.65,
+              animation: "hs-shine 7s linear infinite",
+              transition: "opacity .3s ease",
+            },
+          }}
           placeholder="M3 E46, Clio RS, bleu…"
           type="search"
           size="small"
           value={search}
           onChange={(event) => filter(setSearch)(event.target.value)}
-          sx={{ flexGrow: 1 }}
         />
         <TextField
           select

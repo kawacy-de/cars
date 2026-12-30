@@ -10,7 +10,7 @@ export default function GalleryPage() {
   return (
     <Container maxWidth="lg" sx={{ py: 4 }}>
       <Typography variant="h3" component="h1" gutterBottom sx={{ fontWeight: 700 }}>
-        Galerie
+        Collection
       </Typography>
       <CarGallery cars={getGalleryCars()} />
     </Container>
