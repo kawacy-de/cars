@@ -18,6 +18,8 @@ import DirectionsCarIcon from "@mui/icons-material/DirectionsCar";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 import { fold } from "@/lib/carName";
 import { STATUSES, type CarStatus, type GalleryCar } from "@/types/gallery";
+import NextLink from "next/link";
+import Link from "@mui/material/Link";
 
 const PAGE_SIZE = 48;
 const ALL = "all";
@@ -58,6 +60,15 @@ function CarCard({ car }: { car: GalleryCar }) {
             sx={{ position: "absolute", right: 8, top: 8 }}
           />
         )}
+        <Link 
+          component={NextLink}
+          href={`/galerie/${car.id}`}
+          color="inherit"
+          underline="none"
+          sx={{ "&::after": { content: '""', position: "absolute", inset: 0 } }}
+        >
+          {car.name}
+        </Link>
       </Box>
       <CardContent sx={{ flexGrow: 1, display: "flex", flexDirection: "column", gap: 1 }}>
         <Typography variant="subtitle1" component="h2" sx={{ fontWeight: 600, lineHeight: 1.3 }}>

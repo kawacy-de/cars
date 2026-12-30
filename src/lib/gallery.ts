@@ -52,3 +52,7 @@ export function getGalleryCars(): GalleryCar[] {
 
   return [...cars.values()];
 }
+
+export function getGalleryCar(id: string): GalleryCar | undefined {
+  return getGalleryCars().find((car) => car.id === id);
+}
