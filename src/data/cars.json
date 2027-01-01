@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2027-01-01T19:59:15.582Z",
+  "fetchedAt": "2027-01-01T20:24:47.918Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -16188,18 +16188,6 @@
               ]
             },
             {
-              "id": "33ffd166-f7d5-805d-a7b5-c50f09b5df91",
-              "type": "paragraph",
-              "text": "",
-              "richText": []
-            },
-            {
-              "id": "281fd166-f7d5-8071-9510-f9bb02599526",
-              "type": "paragraph",
-              "text": "",
-              "richText": []
-            },
-            {
               "id": "281fd166-f7d5-8023-9224-e77bdde19210",
               "type": "paragraph",
               "text": "",
@@ -18150,6 +18138,20 @@
                       ]
                     },
                     {
+                      "id": "448fd166-f7d5-809a-b913-c1c57aac0155",
+                      "type": "numbered_list_item",
+                      "text": "BMW G61 530e M Sport Touring Mineral Grey (break)",
+                      "richText": [
+                        {
+                          "text": "BMW G61 530e M Sport Touring Mineral Grey (break)",
+                          "bold": true,
+                          "italic": false,
+                          "strikethrough": false,
+                          "code": false
+                        }
+                      ]
+                    },
+                    {
                       "id": "128fd166-f7d5-801d-ba78-ee21436e2bbd",
                       "type": "numbered_list_item",
                       "text": "Bmw M5 G90 Peable Beach Frozen Orange Metallic 2025 (berline, routière)",
@@ -18171,20 +18173,6 @@
                         {
                           "text": "Bmw M5 Touring Fire red 2025 (break)",
                           "bold": true,
-                          "italic": false,
-                          "strikethrough": false,
-                          "code": false
-                        }
-                      ]
-                    },
-                    {
-                      "id": "19cfd166-f7d5-80f8-b2c3-ea0e8b958539",
-                      "type": "numbered_list_item",
-                      "text": "Bmw M530 E touring (break)",
-                      "richText": [
-                        {
-                          "text": "Bmw M530 E touring (break)",
-                          "bold": false,
                           "italic": false,
                           "strikethrough": false,
                           "code": false
@@ -18672,13 +18660,13 @@
               ]
             },
             {
-              "id": "372fd166-f7d5-80f4-a532-fcfc3a423754",
+              "id": "448fd166-f7d5-8072-863f-cbe0ee67fc62",
               "type": "numbered_list_item",
-              "text": "Bmw M530 E ",
+              "text": "Bmw G61 530e M Sport Touring Mineral Grey",
               "richText": [
                 {
-                  "text": "Bmw M530 E ",
-                  "bold": false,
+                  "text": "Bmw G61 530e M Sport Touring Mineral Grey",
+                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
@@ -18899,10 +18887,10 @@
         {
           "id": "d6f43c59-e919-49b7-8b93-79b9d285e748",
           "type": "paragraph",
-          "text": "492 au total /  440 financées ",
+          "text": "491 au total /  440 financées ",
           "richText": [
             {
-              "text": "492 au total /  440 financées ",
+              "text": "491 au total /  440 financées ",
               "bold": false,
               "italic": false,
               "strikethrough": false,
