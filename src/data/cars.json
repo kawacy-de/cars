@@ -1,6 +1,6 @@
 {
   "title": "Cars",
-  "fetchedAt": "2027-01-01T20:24:47.918Z",
+  "fetchedAt": "2027-01-02T13:36:22.835Z",
   "sections": [
     {
       "id": "6cebbf75-5a14-4453-bfbd-162f0d5fb566",
@@ -10888,6 +10888,20 @@
                   "code": false
                 }
               ]
+            },
+            {
+              "id": "449fd166-f7d5-8035-9fde-fca0b80d2954",
+              "type": "bulleted_list_item",
+              "text": "Renault Clio mk1 16v baccara pas encore reçue pas encore payée",
+              "richText": [
+                {
+                  "text": "Renault Clio mk1 16v baccara pas encore reçue pas encore payée",
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "code": false
+                }
+              ]
             }
           ]
         },
@@ -11227,25 +11241,11 @@
             {
               "id": "277fd166-f7d5-803f-8e13-e2130d8a09ea",
               "type": "numbered_list_item",
-              "text": "Renault clio V6 1/12 ",
+              "text": "Renault clio V6 1/12",
               "richText": [
                 {
-                  "text": "Renault clio V6 1/12 ",
+                  "text": "Renault clio V6 1/12",
                   "bold": false,
-                  "italic": false,
-                  "strikethrough": false,
-                  "code": false
-                }
-              ]
-            },
-            {
-              "id": "3b2fd166-f7d5-809c-9cfb-ebe477daf3d0",
-              "type": "numbered_list_item",
-              "text": "Renault Clio Baccara 1.8 Abyss Green 1995 ok",
-              "richText": [
-                {
-                  "text": "Renault Clio Baccara 1.8 Abyss Green 1995 ok",
-                  "bold": true,
                   "italic": false,
                   "strikethrough": false,
                   "code": false
